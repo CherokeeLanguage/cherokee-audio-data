@@ -136,3 +136,4 @@ ims-toucan-*.txt
 _toucan_ref_audio/
 /*/wav2/
 all-augmented.txt
+.opencode/
